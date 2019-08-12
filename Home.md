@@ -23,3 +23,6 @@ java -jar BatchHa-0.0.1-SNAPSHOT.jar --server.port=8081
 
 java -jar BatchHa-0.0.1-SNAPSHOT.jar --server.port=8082 
 
+After run we will see job are can be run in any jvm randomly
+
+https://drive.google.com/open?id=1pk3__9zRRgZqE0zS4s3LBprVHMNwVoqw
