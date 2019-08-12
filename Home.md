@@ -7,7 +7,8 @@ By the way we have some solution to solve this problem.
 for this example we build jobBroker service and use this for centralize to lock job can not be run in same time.
 
 # Solution Overview
-![](https://drive.google.com/open?id=1-tQdpkO6QfI8O5mePTWA_NJtFI2bPTto)
+https://drive.google.com/open?id=1-tQdpkO6QfI8O5mePTWA_NJtFI2bPTto
+
 
 # Run Testing
 //Run Job Broker Service in terminal1
